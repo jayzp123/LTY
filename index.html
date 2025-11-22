@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dongguan Laitayuan Technology | Precision Mechanical Watches</title>
+    <style>
+        /* Global Styles */
+        body {
+            margin: 0;
+            font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+            color: #333;
+            line-height: 1.6;
+            background-color: #f4f4f4;
+        }
+        a { text-decoration: none; color: inherit; }
+        
+        /* Navigation */
+        header {
+            background: #000;
+            color: #d4af37; /* Champagne Gold */
+            padding: 20px 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-size: 1.4rem;
+            font-weight: bold;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            padding: 0;
+        }
+        nav ul li {
+            margin-left: 20px;
+        }
+        nav a {
+            color: #fff;
+            font-size: 0.95rem;
+            transition: color 0.3s;
+            text-transform: uppercase;
+        }
+        nav a:hover {
+            color: #d4af37;
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 80vh;
+            /* Using a watch movement related background image */
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1523170335258-f5ed11844a49?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: #fff;
+            margin-top: 60px;
+        }
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            color: #d4af37;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto 30px auto;
+            font-weight: 300;
+        }
+        .btn {
+            display: inline-block;
+            padding: 12px 35px;
+            background: #d4af37;
+            color: #000;
+            border-radius: 4px;
+            font-weight: bold;
+            text-transform: uppercase;
+            transition: background 0.3s;
+            letter-spacing: 1px;
+        }
+        .btn:hover {
+            background: #b59026;
+        }
+
+        /* Services Section */
+        .section {
+            padding: 80px 0;
+            background: #fff;
+            text-align: center;
+        }
+        .section-title {
+            font-size: 2rem;
+            margin-bottom: 50px;
+            position: relative;
+            display: inline-block;
+            text-transform: uppercase;
+        }
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 3px;
+            background: #d4af37;
+            margin: 15px auto 0;
+        }
+        .services {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+        .service-item {
+            flex: 1;
+            min-width: 300px;
+            margin: 20px;
+            padding: 30px;
+            border: 1px solid #eee;
+            border-radius: 5px;
+            transition: transform 0.3s;
+        }
+        .service-item h3 {
+            margin-top: 0;
+            color: #222;
+        }
+        .service-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            border-color: #d4af37;
+        }
+
+        /* Contact Section */
+        .contact-info {
+            background: #1a1a1a;
+            color: #fff;
+            padding: 70px 0;
+            text-align: center;
+        }
+        .contact-card {
+            background: #2c2c2c;
+            padding: 50px;
+            border-radius: 8px;
+            display: inline-block;
+            max-width: 700px;
+            width: 90%;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+        .contact-card h3 {
+            color: #d4af37;
+            margin-bottom: 30px;
+            font-size: 1.5rem;
+        }
+        .contact-item {
+            margin: 20px 0;
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+        .contact-label {
+            color: #999;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        /* Footer */
+        footer {
+            background: #000;
+            color: #555;
+            text-align: center;
+            padding: 25px 0;
+            font-size: 0.85rem;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2rem; }
+            .container { flex-direction: column; }
+            nav ul { margin-top: 20px; }
+            .logo { font-size: 1.2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="logo">Laitayuan Tech</div>
+            <nav>
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="hero" class="hero">
+        <div class="content">
+            <h1>The Art of Precision</h1>
+            <p>Dongguan Laitayuan Technology Co., Ltd. specializes in the manufacturing of high-quality mechanical watches. Blending traditional craftsmanship with modern engineering.</p>
+            <a href="#contact" class="btn">Inquire Now</a>
+        </div>
+    </section>
+
+    <section id="services" class="section">
+        <div class="container">
+            <h2 class="section-title">Our Expertise</h2>
+            <div class="services">
+                <div class="service-item">
+                    <h3>Movement R&D</h3>
+                    <p>Specializing in the research and development of high-precision mechanical movements, ensuring every second counts with absolute accuracy.</p>
+                </div>
+                <div class="service-item">
+                    <h3>OEM/ODM Manufacturing</h3>
+                    <p>Providing one-stop watch manufacturing solutions. From initial design concepts to final assembly and quality control.</p>
+                </div>
+                <div class="service-item">
+                    <h3>Precision Machining</h3>
+                    <p>Expert machining of watch cases, gears, and intricate components using advanced CNC technology and premium materials.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-info">
+        <div class="container">
+            <h2 class="section-title" style="color: #fff;">Get In Touch</h2>
+            <div class="contact-card">
+                <h3>Dongguan Laitayuan Technology Co., Ltd.</h3>
+                
+                <div class="contact-item">
+                    <span class="contact-label">Address</span>
+                    Room 303, No. 10, Guanzhang Road (Dongcheng Section),<br>
+                    Dongcheng Street, Dongguan City,<br>
+                    Guangdong Province, China.
+                </div>
+                
+                <div class="contact-item">
+                    <span class="contact-label">Core Business</span>
+                    Professional Mechanical Watch Manufacturing
+                </div>
+                
+                <div class="contact-item">
+                    <small style="color: #777; margin-top: 20px; display: block;">Global shipping & International orders accepted.</small>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Dongguan Laitayuan Technology Co., Ltd. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
